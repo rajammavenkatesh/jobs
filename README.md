@@ -1,75 +1,30 @@
-# Project Title
+# Jobs Repository
 
-A brief description of what this project does and who it's for.
+## Overview
+This repository contains job-related scripts and tools.
 
-## Table of Contents
-
-- [Installation](#installation)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
+## Features
+- Job listing
+- Job application
+- Job tracking
 
 ## Installation
-
-Detailed instructions on how to install and set up the project. This can include:
-
-1. Clone the repository:
-   ```sh
-   git clone https://github.com/rajammavenkatesh/jobs.git
-   ```
-2. Navigate to the project directory:
-   ```sh
-   cd jobs
-   ```
-3. Install dependencies:
-   ```sh
-   npm install
-   ```
-4. Additional setup steps, if any.
+1. Clone the repository: `git clone https://github.com/rajammavenkatesh/jobs.git`
+2. Navigate to the project directory: `cd jobs`
+3. Install dependencies: `npm install`
 
 ## Usage
-
-Instructions on how to use the project. This can include code examples and screenshots:
-
-1. How to run the project:
-   ```sh
-   npm start
-   ```
-2. Example usage:
-   ```sh
-   // Example code or commands
-   ```
+- To list jobs: `npm run list`
+- To apply for a job: `npm run apply`
+- To track job applications: `npm run track`
 
 ## Contributing
-
-Guidelines for contributing to the project. This can include:
-
-1. Fork the repository.
-2. Create a new branch:
-   ```sh
-   git checkout -b feature/YourFeature
-   ```
-3. Make your changes and commit them:
-   ```sh
-   git commit -m 'Add some feature'
-   ```
-4. Push to the branch:
-   ```sh
-   git push origin feature/YourFeature
-   ```
-5. Open a pull request.
+1. Fork the repository
+2. Create a new branch: `git checkout -b feature-branch`
+3. Make your changes
+4. Commit your changes: `git commit -m 'Add some feature'`
+5. Push to the branch: `git push origin feature-branch`
+6. Open a pull request
 
 ## License
-
-Information about the project's license. For example:
-
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-How to get in touch with the project maintainers. For example:
-
-- **Name**: Rajammavenkatesh
-- **Email**: [your-email@example.com](mailto:your-email@example.com)
-- **GitHub**: [rajammavenkatesh](https://github.com/rajammavenkatesh)
